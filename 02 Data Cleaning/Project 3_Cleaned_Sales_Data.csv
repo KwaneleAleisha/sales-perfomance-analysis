@@ -1,0 +1,503 @@
+﻿OrderID,OrderDate,Region,SalesRep,Product,Category,UnitsSold,UnitPrice,DiscountPct,SalesAmount,CostAmount,Profit
+ORD0003,1/16/2026,Free State,Megan,Monitor,Electronics,4,2200,0,8800.00,5800.00,3000.00
+ORD0004,1/14/2026,Eastern Cape,Megan,Mouse,Accessories,7,250,0,1750.00,770.00,980.00
+ORD0006,3/21/2026,Gauteng,Sipho,Mouse,Accessories,6,250,0,1500.00,660.00,840.00
+ORD0008,8/24/2026,Free State,Ayesha,Monitor,Electronics,7,2200,0,15400.00,10150.00,5250.00
+ORD0009,11/18/2026,Gauteng,Daniel,Office Desk,Furniture,4,3200,0,12800.00,8400.00,4400.00
+ORD0010,4/27/2026,Gauteng,Sipho,Desk Chair,Furniture,2,1800,0,3600.00,2100.00,1500.00
+ORD0011,5/23/2026,KwaZulu-Natal,Ayesha,Printer,Electronics,6,2600,0,15600.00,11100.00,4500.00
+ORD0014,10/13/2026,Western Cape,Thabo,Mouse,Accessories,6,250,0,1500.00,660.00,840.00
+ORD0015,6/11/2026,Western Cape,Megan,Headset,Accessories,5,700,0,3500.00,1800.00,1700.00
+ORD0019,9/18/2026,Gauteng,Lerato,Printer,Electronics,2,2600,0,5200.00,3700.00,1500.00
+ORD0022,2/28/2026,KwaZulu-Natal,Sipho,Desk Chair,Furniture,6,1800,0,10800.00,6300.00,4500.00
+ORD0026,11/3/2026,Gauteng,Ayesha,Office Desk,Furniture,8,3200,0,25600.00,16800.00,8800.00
+ORD0027,6/7/2026,Free State,Thabo,Mouse,Accessories,1,250,0,250.00,110.00,140.00
+ORD0031,9/22/2026,Western Cape,Thabo,Printer,Electronics,2,2600,0,5200.00,3700.00,1500.00
+ORD0033,2/6/2026,Gauteng,Ayesha,Laptop,Electronics,4,8500,0,34000.00,24400.00,9600.00
+ORD0037,8/28/2026,Eastern Cape,Daniel,Laptop,Electronics,2,8500,0,17000.00,12200.00,4800.00
+ORD0038,6/23/2026,Western Cape,Megan,Monitor,Electronics,4,2200,0,8800.00,5800.00,3000.00
+ORD0039,8/18/2026,KwaZulu-Natal,Sipho,Keyboard,Accessories,7,450,0,3150.00,1540.00,1610.00
+ORD0041,10/4/2026,Western Cape,Sipho,Laptop,Electronics,2,8500,0,17000.00,12200.00,4800.00
+ORD0044,8/5/2026,KwaZulu-Natal,Lerato,Printer,Electronics,3,2600,0,7800.00,5550.00,2250.00
+ORD0045,1/30/2026,Gauteng,Megan,Laptop,Electronics,6,8500,0,51000.00,36600.00,14400.00
+ORD0049,9/25/2026,KwaZulu-Natal,Lerato,Office Desk,Furniture,5,3200,0,16000.00,10500.00,5500.00
+ORD0052,2/7/2026,KwaZulu-Natal,Thabo,Mouse,Accessories,5,250,0,1250.00,550.00,700.00
+ORD0053,5/6/2026,Eastern Cape,Megan,Office Desk,Furniture,5,3200,0,16000.00,10500.00,5500.00
+ORD0054,6/4/2026,Western Cape,Ayesha,Laptop,Electronics,5,8500,0,42500.00,30500.00,12000.00
+ORD0059,8/15/2026,Gauteng,Daniel,Headset,Accessories,1,700,0,700.00,360.00,340.00
+ORD0062,7/3/2026,KwaZulu-Natal,Megan,Mouse,Accessories,4,250,0,1000.00,440.00,560.00
+ORD0063,7/28/2026,Western Cape,Sipho,Keyboard,Accessories,4,450,0,1800.00,880.00,920.00
+ORD0065,3/23/2026,Eastern Cape,Lerato,Monitor,Electronics,7,2200,0,15400.00,10150.00,5250.00
+ORD0073,4/11/2026,KwaZulu-Natal,Megan,Office Desk,Furniture,7,3200,0,22400.00,14700.00,7700.00
+ORD0076,4/9/2026,Free State,Megan,Headset,Accessories,7,700,0,4900.00,2520.00,2380.00
+ORD0079,4/20/2026,KwaZulu-Natal,Megan,Printer,Electronics,3,2600,0,7800.00,5550.00,2250.00
+ORD0080,11/21/2026,KwaZulu-Natal,Lerato,Office Desk,Furniture,2,3200,0,6400.00,4200.00,2200.00
+ORD0081,4/12/2026,Western Cape,Sipho,Keyboard,Accessories,1,450,0,450.00,220.00,230.00
+ORD0083,7/16/2026,Western Cape,Daniel,Printer,Electronics,7,2600,0,18200.00,12950.00,5250.00
+ORD0084,1/3/2026,Western Cape,Daniel,Monitor,Electronics,7,2200,0,15400.00,10150.00,5250.00
+ORD0088,9/1/2026,KwaZulu-Natal,Megan,Printer,Electronics,5,2600,0,13000.00,9250.00,3750.00
+ORD0091,2/11/2026,Eastern Cape,Daniel,Keyboard,Accessories,3,450,0,1350.00,660.00,690.00
+ORD0093,10/5/2026,Western Cape,Sipho,Printer,Electronics,7,2600,0,18200.00,12950.00,5250.00
+ORD0099,1/14/2026,Eastern Cape,Lerato,Monitor,Electronics,7,2200,0,15400.00,10150.00,5250.00
+ORD0103,4/25/2026,Western Cape,Lerato,Monitor,Electronics,1,2200,0,2200.00,1450.00,750.00
+ORD0104,1/11/2026,Eastern Cape,Daniel,Keyboard,Accessories,4,450,0,1800.00,880.00,920.00
+ORD0110,7/9/2026,Eastern Cape,Sipho,Monitor,Electronics,6,2200,0,13200.00,8700.00,4500.00
+ORD0113,10/31/2026,Gauteng,Ayesha,Desk Chair,Furniture,6,1800,0,10800.00,6300.00,4500.00
+ORD0119,9/1/2026,Gauteng,Ayesha,Printer,Electronics,8,2600,0,20800.00,14800.00,6000.00
+ORD0127,1/24/2026,Eastern Cape,Thabo,Laptop,Electronics,5,8500,0,42500.00,30500.00,12000.00
+ORD0131,3/18/2026,Gauteng,Megan,Desk Chair,Furniture,2,1800,0,3600.00,2100.00,1500.00
+ORD0134,11/9/2026,KwaZulu-Natal,Daniel,Monitor,Electronics,4,2200,0,8800.00,5800.00,3000.00
+ORD0135,2/11/2026,Free State,Thabo,Keyboard,Accessories,4,450,0,1800.00,880.00,920.00
+ORD0140,3/18/2026,Gauteng,Lerato,Desk Chair,Furniture,3,1800,0,5400.00,3150.00,2250.00
+ORD0141,6/7/2026,Eastern Cape,Daniel,Desk Chair,Furniture,8,1800,0,14400.00,8400.00,6000.00
+ORD0144,5/9/2026,Free State,Megan,Laptop,Electronics,2,8500,0,17000.00,12200.00,4800.00
+ORD0145,1/11/2026,Eastern Cape,Megan,Desk Chair,Furniture,1,1800,0,1800.00,1050.00,750.00
+ORD0155,10/10/2026,Gauteng,Sipho,Headset,Accessories,2,700,0,1400.00,720.00,680.00
+ORD0158,10/10/2026,Free State,Megan,Keyboard,Accessories,7,450,0,3150.00,1540.00,1610.00
+ORD0164,8/31/2026,Eastern Cape,Thabo,Headset,Accessories,7,700,0,4900.00,2520.00,2380.00
+ORD0170,2/16/2026,Eastern Cape,Lerato,Headset,Accessories,2,700,0,1400.00,720.00,680.00
+ORD0172,7/3/2026,Western Cape,Megan,Office Desk,Furniture,7,3200,0,22400.00,14700.00,7700.00
+ORD0173,7/30/2026,Gauteng,Megan,Keyboard,Accessories,3,450,0,1350.00,660.00,690.00
+ORD0178,7/16/2026,Eastern Cape,Megan,Printer,Electronics,2,2600,0,5200.00,3700.00,1500.00
+ORD0179,7/3/2026,Eastern Cape,Ayesha,Desk Chair,Furniture,5,1800,0,9000.00,5250.00,3750.00
+ORD0183,10/24/2026,KwaZulu-Natal,Ayesha,Office Desk,Furniture,3,3200,0,9600.00,6300.00,3300.00
+ORD0184,8/1/2026,Free State,Ayesha,Keyboard,Accessories,4,450,0,1800.00,880.00,920.00
+ORD0186,6/23/2026,Western Cape,Lerato,Monitor,Electronics,8,2200,0,17600.00,11600.00,6000.00
+ORD0189,7/15/2026,Eastern Cape,Thabo,Office Desk,Furniture,2,3200,0,6400.00,4200.00,2200.00
+ORD0190,11/14/2026,Eastern Cape,Daniel,Office Desk,Furniture,4,3200,0,12800.00,8400.00,4400.00
+ORD0191,6/4/2026,Gauteng,Thabo,Headset,Accessories,2,700,0,1400.00,720.00,680.00
+ORD0192,6/5/2026,Western Cape,Megan,Printer,Electronics,2,2600,0,5200.00,3700.00,1500.00
+ORD0194,10/28/2026,Eastern Cape,Megan,Keyboard,Accessories,7,450,0,3150.00,1540.00,1610.00
+ORD0196,8/16/2026,KwaZulu-Natal,Megan,Mouse,Accessories,6,250,0,1500.00,660.00,840.00
+ORD0198,3/4/2026,Free State,Thabo,Printer,Electronics,2,2600,0,5200.00,3700.00,1500.00
+ORD0199,1/26/2026,Free State,Lerato,Office Desk,Furniture,4,3200,0,12800.00,8400.00,4400.00
+ORD0200,2/5/2026,KwaZulu-Natal,Lerato,Mouse,Accessories,4,250,0,1000.00,440.00,560.00
+ORD0201,11/2/2026,Western Cape,Megan,Laptop,Electronics,5,8500,0,42500.00,30500.00,12000.00
+ORD0202,5/9/2026,Western Cape,Thabo,Keyboard,Accessories,2,450,0,900.00,440.00,460.00
+ORD0203,7/3/2026,Western Cape,Ayesha,Mouse,Accessories,6,250,0,1500.00,660.00,840.00
+ORD0207,9/24/2026,Gauteng,Sipho,Desk Chair,Furniture,8,1800,0,14400.00,8400.00,6000.00
+ORD0209,2/11/2026,Western Cape,Ayesha,Office Desk,Furniture,3,3200,0,9600.00,6300.00,3300.00
+ORD0211,8/21/2026,Free State,Daniel,Headset,Accessories,2,700,0,1400.00,720.00,680.00
+ORD0212,4/21/2026,Eastern Cape,Ayesha,Headset,Accessories,8,700,0,5600.00,2880.00,2720.00
+ORD0213,8/21/2026,KwaZulu-Natal,Sipho,Headset,Accessories,7,700,0,4900.00,2520.00,2380.00
+ORD0214,6/10/2026,Eastern Cape,Thabo,Desk Chair,Furniture,6,1800,0,10800.00,6300.00,4500.00
+ORD0221,8/8/2026,Western Cape,Ayesha,Laptop,Electronics,5,8500,0,42500.00,30500.00,12000.00
+ORD0222,6/8/2026,Western Cape,Lerato,Office Desk,Furniture,6,3200,0,19200.00,12600.00,6600.00
+ORD0223,10/17/2026,Gauteng,Thabo,Headset,Accessories,2,700,0,1400.00,720.00,680.00
+ORD0226,2/13/2026,Free State,Thabo,Laptop,Electronics,3,8500,0,25500.00,18300.00,7200.00
+ORD0228,8/15/2026,Free State,Thabo,Headset,Accessories,5,700,0,3500.00,1800.00,1700.00
+ORD0230,9/27/2026,Eastern Cape,Megan,Desk Chair,Furniture,1,1800,0,1800.00,1050.00,750.00
+ORD0232,5/11/2026,Gauteng,Sipho,Desk Chair,Furniture,6,1800,0,10800.00,6300.00,4500.00
+ORD0238,7/5/2026,Western Cape,Sipho,Monitor,Electronics,7,2200,0,15400.00,10150.00,5250.00
+ORD0240,6/23/2026,Gauteng,Megan,Mouse,Accessories,6,250,0,1500.00,660.00,840.00
+ORD0242,11/27/2026,Western Cape,Ayesha,Keyboard,Accessories,4,450,0,1800.00,880.00,920.00
+ORD0243,4/12/2026,Western Cape,Daniel,Keyboard,Accessories,3,450,0,1350.00,660.00,690.00
+ORD0248,1/30/2026,Gauteng,Megan,Office Desk,Furniture,5,3200,0,16000.00,10500.00,5500.00
+ORD0252,2/13/2026,Eastern Cape,Sipho,Keyboard,Accessories,1,450,0,450.00,220.00,230.00
+ORD0260,4/20/2026,Western Cape,Lerato,Office Desk,Furniture,8,3200,0,25600.00,16800.00,8800.00
+ORD0261,3/21/2026,Free State,Megan,Monitor,Electronics,5,2200,0,11000.00,7250.00,3750.00
+ORD0263,7/12/2026,Free State,Lerato,Keyboard,Accessories,3,450,0,1350.00,660.00,690.00
+ORD0265,11/9/2026,Free State,Lerato,Desk Chair,Furniture,8,1800,0,14400.00,8400.00,6000.00
+ORD0273,7/17/2026,Gauteng,Ayesha,Monitor,Electronics,6,2200,0,13200.00,8700.00,4500.00
+ORD0274,2/20/2026,Gauteng,Ayesha,Office Desk,Furniture,3,3200,0,9600.00,6300.00,3300.00
+ORD0276,2/10/2026,Western Cape,Megan,laptop,Electronics,5,8500,0,42500.00,30500.00,12000.00
+ORD0284,7/18/2026,KwaZulu-Natal,Thabo,Office Desk,Furniture,5,3200,0,16000.00,10500.00,5500.00
+ORD0286,1/23/2026,Eastern Cape,Daniel,Office Desk,Furniture,6,3200,0,19200.00,12600.00,6600.00
+ORD0287,9/3/2026,Eastern Cape,Thabo,Keyboard,Accessories,3,450,0,1350.00,660.00,690.00
+ORD0288,5/31/2026,Gauteng,Ayesha,Mouse,Accessories,1,250,0,250.00,110.00,140.00
+ORD0290,4/8/2026,KwaZulu-Natal,Ayesha,Desk Chair,Furniture,6,1800,0,10800.00,6300.00,4500.00
+ORD0293,5/17/2026,Eastern Cape,Megan,Monitor,Electronics,7,2200,0,15400.00,10150.00,5250.00
+ORD0294,4/3/2026,Gauteng,Ayesha,Desk Chair,Furniture,6,1800,0,10800.00,6300.00,4500.00
+ORD0296,8/16/2026,KwaZulu-Natal,Megan,Office Desk,Furniture,8,3200,0,25600.00,16800.00,8800.00
+ORD0297,8/11/2026,Eastern Cape,Ayesha,Desk Chair,Furniture,1,1800,0,1800.00,1050.00,750.00
+ORD0298,9/20/2026,Free State,Daniel,Keyboard,Accessories,1,450,0,450.00,220.00,230.00
+ORD0299,8/13/2026,Western Cape,Daniel,Laptop,Electronics,3,8500,0,25500.00,18300.00,7200.00
+ORD0303,5/23/2026,Western Cape,Sipho,Mouse,Accessories,2,250,0,500.00,220.00,280.00
+ORD0306,3/11/2026,Eastern Cape,Thabo,Monitor,Electronics,8,2200,0,17600.00,11600.00,6000.00
+ORD0309,3/4/2026,Eastern Cape,Thabo,Mouse,Accessories,3,250,0,750.00,330.00,420.00
+ORD0312,7/30/2026,KwaZulu-Natal,Daniel,Headset,Accessories,2,700,0,1400.00,720.00,680.00
+ORD0315,3/5/2026,Western Cape,Ayesha,Keyboard,Accessories,5,450,0,2250.00,1100.00,1150.00
+ORD0316,4/26/2026,KwaZulu-Natal,Lerato,Office Desk,Furniture,5,3200,0,16000.00,10500.00,5500.00
+ORD0318,2/17/2026,Free State,Daniel,Keyboard,Accessories,3,450,0,1350.00,660.00,690.00
+ORD0319,11/6/2026,Gauteng,Thabo,Office Desk,Furniture,1,3200,0,3200.00,2100.00,1100.00
+ORD0325,6/13/2026,KwaZulu-Natal,Megan,Office Desk,Furniture,7,3200,0,22400.00,14700.00,7700.00
+ORD0326,10/15/2026,Eastern Cape,Thabo,Monitor,Electronics,6,2200,0,13200.00,8700.00,4500.00
+ORD0327,5/17/2026,Gauteng,Thabo,Printer,Electronics,4,2600,0,10400.00,7400.00,3000.00
+ORD0328,5/29/2026,Western Cape,Ayesha,Headset,Accessories,7,700,0,4900.00,2520.00,2380.00
+ORD0329,10/23/2026,Eastern Cape,Megan,Office Desk,Furniture,4,3200,0,12800.00,8400.00,4400.00
+ORD0331,7/21/2026,Free State,Ayesha,Printer,Electronics,4,2600,0,10400.00,7400.00,3000.00
+ORD0333,8/29/2026,Eastern Cape,Lerato,Desk Chair,Furniture,1,1800,0,1800.00,1050.00,750.00
+ORD0339,9/14/2026,Western Cape,Daniel,Laptop,Electronics,1,8500,0,8500.00,6100.00,2400.00
+ORD0340,6/20/2026,Free State,Megan,Printer,Electronics,8,2600,0,20800.00,14800.00,6000.00
+ORD0341,3/13/2026,Eastern Cape,Megan,Office Desk,Furniture,6,3200,0,19200.00,12600.00,6600.00
+ORD0343,1/9/2026,Eastern Cape,Megan,Office Desk,Furniture,6,3200,0,19200.00,12600.00,6600.00
+ORD0345,4/27/2026,Free State,Daniel,Laptop,Electronics,8,8500,0,68000.00,48800.00,19200.00
+ORD0346,11/14/2026,Gauteng,Megan,Headset,Accessories,3,700,0,2100.00,1080.00,1020.00
+ORD0354,6/28/2026,Free State,Daniel,Desk Chair,Furniture,5,1800,0,9000.00,5250.00,3750.00
+ORD0357,5/12/2026,Free State,Ayesha,Printer,Electronics,4,2600,0,10400.00,7400.00,3000.00
+ORD0358,10/15/2026,Free State,Daniel,Desk Chair,Furniture,3,1800,0,5400.00,3150.00,2250.00
+ORD0359,10/28/2026,Free State,Lerato,Mouse,Accessories,4,250,0,1000.00,440.00,560.00
+ORD0360,11/23/2026,Eastern Cape,Ayesha,Mouse,Accessories,1,250,0,250.00,110.00,140.00
+ORD0361,8/30/2026,Free State,Lerato,Monitor,Electronics,3,2200,0,6600.00,4350.00,2250.00
+ORD0362,7/28/2026,KwaZulu-Natal,Ayesha,Printer,Electronics,8,2600,0,20800.00,14800.00,6000.00
+ORD0364,1/20/2026,Gauteng,Sipho,Keyboard,Accessories,7,450,0,3150.00,1540.00,1610.00
+ORD0365,9/11/2026,Gauteng,Ayesha,Keyboard,Accessories,5,450,0,2250.00,1100.00,1150.00
+ORD0368,4/9/2026,Eastern Cape,Daniel,Monitor,Electronics,6,2200,0,13200.00,8700.00,4500.00
+ORD0371,2/14/2026,Western Cape,Sipho,Headset,Accessories,2,700,0,1400.00,720.00,680.00
+ORD0375,3/2/2026,Eastern Cape,Daniel,Printer,Electronics,5,2600,0,13000.00,9250.00,3750.00
+ORD0380,7/5/2026,Free State,Megan,Monitor,Electronics,2,2200,0,4400.00,2900.00,1500.00
+ORD0382,3/1/2026,Free State,Sipho,Mouse,Accessories,8,250,0,2000.00,880.00,1120.00
+ORD0390,10/3/2026,Gauteng,Thabo,Headset,Accessories,3,700,0,2100.00,1080.00,1020.00
+ORD0392,5/7/2026,KwaZulu-Natal,Lerato,Printer,Electronics,6,2600,0,15600.00,11100.00,4500.00
+ORD0395,11/3/2026,Eastern Cape,Sipho,Laptop,Electronics,4,8500,0,34000.00,24400.00,9600.00
+ORD0396,4/30/2026,Free State,Ayesha,Mouse,Accessories,1,250,0,250.00,110.00,140.00
+ORD0397,4/30/2026,KwaZulu-Natal,Lerato,Office Desk,Furniture,6,3200,0,19200.00,12600.00,6600.00
+ORD0406,11/6/2026,Free State,Daniel,Laptop,Electronics,2,8500,0,17000.00,12200.00,4800.00
+ORD0407,10/14/2026,KwaZulu-Natal,Ayesha,Mouse,Accessories,8,250,0,2000.00,880.00,1120.00
+ORD0408,1/8/2026,Eastern Cape,Lerato,Mouse,Accessories,4,250,0,1000.00,440.00,560.00
+ORD0409,11/6/2026,Free State,Ayesha,Mouse,Accessories,7,250,0,1750.00,770.00,980.00
+ORD0413,1/24/2026,KwaZulu-Natal,Megan,Mouse,Accessories,3,250,0,750.00,330.00,420.00
+ORD0414,10/27/2026,Western Cape,Ayesha,Headset,Accessories,5,700,0,3500.00,1800.00,1700.00
+ORD0418,10/5/2026,Gauteng,Thabo,Laptop,Electronics,1,8500,0,8500.00,6100.00,2400.00
+ORD0419,7/31/2026,Western Cape,Thabo,Keyboard,Accessories,4,450,0,1800.00,880.00,920.00
+ORD0420,4/22/2026,Free State,Daniel,Printer,Electronics,6,2600,0,15600.00,11100.00,4500.00
+ORD0421,11/12/2026,Gauteng,Megan,Printer,Electronics,8,2600,0,20800.00,14800.00,6000.00
+ORD0422,10/10/2026,Free State,Daniel,Headset,Accessories,1,700,0,700.00,360.00,340.00
+ORD0424,2/24/2026,Western Cape,Megan,Monitor,Electronics,3,2200,0,6600.00,4350.00,2250.00
+ORD0427,4/26/2026,Gauteng,Sipho,Desk Chair,Furniture,2,1800,0,3600.00,2100.00,1500.00
+ORD0428,7/14/2026,Gauteng,Daniel,Headset,Accessories,8,700,0,5600.00,2880.00,2720.00
+ORD0430,2/18/2026,Free State,Sipho,Laptop,Electronics,4,8500,0,34000.00,24400.00,9600.00
+ORD0432,1/17/2026,Western Cape,Megan,Keyboard,Accessories,6,450,0,2700.00,1320.00,1380.00
+ORD0435,2/10/2026,Eastern Cape,Lerato,Office Desk,Furniture,1,3200,0,3200.00,2100.00,1100.00
+ORD0437,5/20/2026,KwaZulu-Natal,Megan,Printer,Electronics,8,2600,0,20800.00,14800.00,6000.00
+ORD0439,11/13/2026,Gauteng,Ayesha,Desk Chair,Furniture,4,1800,0,7200.00,4200.00,3000.00
+ORD0442,5/19/2026,Western Cape,Sipho,Monitor,Electronics,3,2200,0,6600.00,4350.00,2250.00
+ORD0443,8/18/2026,Gauteng,Ayesha,Headset,Accessories,2,700,0,1400.00,720.00,680.00
+ORD0446,9/24/2026,Western Cape,Ayesha,Keyboard,Accessories,7,450,0,3150.00,1540.00,1610.00
+ORD0447,6/4/2026,Gauteng,Lerato,Desk Chair,Furniture,8,1800,0,14400.00,8400.00,6000.00
+ORD0450,4/11/2026,KwaZulu-Natal,Thabo,Printer,Electronics,2,2600,0,5200.00,3700.00,1500.00
+ORD0453,4/13/2026,Eastern Cape,Ayesha,Printer,Electronics,6,2600,0,15600.00,11100.00,4500.00
+ORD0458,6/5/2026,Eastern Cape,Sipho,Mouse,Accessories,5,250,0,1250.00,550.00,700.00
+ORD0461,11/23/2026,KwaZulu-Natal,Lerato,Monitor,Electronics,2,2200,0,4400.00,2900.00,1500.00
+ORD0463,1/6/2026,Free State,Daniel,Monitor,Electronics,5,2200,0,11000.00,7250.00,3750.00
+ORD0465,10/29/2026,Eastern Cape,Thabo,Keyboard,Accessories,6,450,0,2700.00,1320.00,1380.00
+ORD0466,6/1/2026,Western Cape,Ayesha,Headset,Accessories,2,700,0,1400.00,720.00,680.00
+ORD0467,6/9/2026,Free State,Sipho,Office Desk,Furniture,8,3200,0,25600.00,16800.00,8800.00
+ORD0469,2/4/2026,Gauteng,Ayesha,Desk Chair,Furniture,1,1800,0,1800.00,1050.00,750.00
+ORD0479,3/10/2026,KwaZulu-Natal,Thabo,Office Desk,Furniture,2,3200,0,6400.00,4200.00,2200.00
+ORD0484,1/5/2026,Eastern Cape,Megan,Printer,Electronics,3,2600,0,7800.00,5550.00,2250.00
+ORD0486,8/16/2026,Free State,Thabo,Printer,Electronics,3,2600,0,7800.00,5550.00,2250.00
+ORD0491,2/22/2026,Eastern Cape,Ayesha,Mouse,Accessories,5,250,0,1250.00,550.00,700.00
+ORD0492,6/28/2026,Western Cape,Lerato,Monitor,Electronics,8,2200,0,17600.00,11600.00,6000.00
+ORD0493,10/29/2026,Free State,Lerato,Office Desk,Furniture,7,3200,0,22400.00,14700.00,7700.00
+ORD0497,3/6/2026,KwaZulu-Natal,Lerato,Keyboard,Accessories,4,450,0,1800.00,880.00,920.00
+ORD0499,8/1/2026,Gauteng,Sipho,Headset,Accessories,8,700,0,5600.00,2880.00,2720.00
+ORD0007,2/19/2026,KwaZulu-Natal,Thabo,Office Desk,Furniture,6,3200,0.15,16320.00,12600.00,3720.00
+ORD0012,4/18/2026,Western Cape,Megan,Desk Chair,Furniture,2,1800,0.15,3060.00,2100.00,960.00
+ORD0025,3/20/2026,Free State,Thabo,Office Desk,Furniture,3,3200,0.15,8160.00,6300.00,1860.00
+ORD0056,4/18/2026,Free State,Sipho,Office Desk,Furniture,4,3200,0.05,12160.00,8400.00,3760.00
+ORD0058,1/2/2026,Western Cape,Daniel,Office Desk,Furniture,3,3200,0.05,9120.00,6300.00,2820.00
+ORD0068,5/23/2026,KwaZulu-Natal,Thabo,Office Desk,Furniture,7,3200,0.15,19040.00,14700.00,4340.00
+ORD0069,3/1/2026,KwaZulu-Natal,Thabo,Desk Chair,Furniture,3,1800,0.15,4590.00,3150.00,1440.00
+ORD0075,7/29/2026,Free State,Lerato,Office Desk,Furniture,7,3200,0.05,21280.00,14700.00,6580.00
+ORD0078,8/9/2026,Eastern Cape,Daniel,Office Desk,Furniture,8,3200,0.1,23040.00,16800.00,6240.00
+ORD0100,1/26/2026,Western Cape,Sipho,Desk Chair,Furniture,7,1800,0.05,11970.00,7350.00,4620.00
+ORD0101,6/17/2026,Eastern Cape,Ayesha,Office Desk,Furniture,7,3200,0.05,21280.00,14700.00,6580.00
+ORD0107,1/14/2026,Western Cape,Thabo,Desk Chair,Furniture,7,1800,0.1,11340.00,7350.00,3990.00
+ORD0112,4/1/2026,Eastern Cape,Daniel,Desk Chair,Furniture,8,1800,0.1,12960.00,8400.00,4560.00
+ORD0115,7/14/2026,KwaZulu-Natal,Lerato,Office Desk,Furniture,1,3200,0.1,2880.00,2100.00,780.00
+ORD0117,11/2/2026,Western Cape,Thabo,Desk Chair,Furniture,1,1800,0.15,1530.00,1050.00,480.00
+ORD0121,8/31/2026,KwaZulu-Natal,Ayesha,Office Desk,Furniture,7,3200,0.15,19040.00,14700.00,4340.00
+ORD0122,8/21/2026,Western Cape,Thabo,Desk Chair,Furniture,5,1800,0.05,8550.00,5250.00,3300.00
+ORD0123,4/9/2026,Western Cape,Lerato,Office Desk,Furniture,2,3200,0.15,5440.00,4200.00,1240.00
+ORD0126,4/2/2026,Western Cape,Ayesha,Desk Chair,Furniture,1,1800,0.15,1530.00,1050.00,480.00
+ORD0128,1/7/2026,Eastern Cape,Ayesha,Desk Chair,Furniture,8,1800,0.1,12960.00,8400.00,4560.00
+ORD0146,8/15/2026,Eastern Cape,Daniel,Desk Chair,Furniture,3,1800,0.15,4590.00,3150.00,1440.00
+ORD0149,9/11/2026,Gauteng,Sipho,Desk Chair,Furniture,7,1800,0.15,10710.00,7350.00,3360.00
+ORD0150,2/15/2026,Gauteng,Sipho,Office Desk,Furniture,5,3200,0.05,15200.00,10500.00,4700.00
+ORD0152,9/23/2026,Gauteng,Lerato,Office Desk,Furniture,8,3200,0.1,23040.00,16800.00,6240.00
+ORD0165,3/6/2026,Gauteng,Megan,Office Desk,Furniture,2,3200,0.1,5760.00,4200.00,1560.00
+ORD0167,8/29/2026,Eastern Cape,Daniel,Desk Chair,Furniture,6,1800,0.15,9180.00,6300.00,2880.00
+ORD0168,2/11/2026,Eastern Cape,Megan,Office Desk,Furniture,7,3200,0.05,21280.00,14700.00,6580.00
+ORD0175,8/25/2026,Gauteng,Sipho,Desk Chair,Furniture,8,1800,0.05,13680.00,8400.00,5280.00
+ORD0185,9/29/2026,Eastern Cape,Ayesha,Desk Chair,Furniture,3,1800,0.05,5130.00,3150.00,1980.00
+ORD0187,7/23/2026,Gauteng,Ayesha,Office Desk,Furniture,2,3200,0.1,5760.00,4200.00,1560.00
+ORD0195,7/28/2026,Western Cape,Sipho,Desk Chair,Furniture,1,1800,0.05,1710.00,1050.00,660.00
+ORD0197,11/27/2026,KwaZulu-Natal,Lerato,Office Desk,Furniture,1,3200,0.1,2880.00,2100.00,780.00
+ORD0210,11/16/2026,Free State,Ayesha,Office Desk,Furniture,7,3200,0.15,19040.00,14700.00,4340.00
+ORD0218,1/27/2026,Gauteng,Megan,Desk Chair,Furniture,5,1800,0.05,8550.00,5250.00,3300.00
+ORD0220,6/29/2026,Free State,Lerato,Office Desk,Furniture,2,3200,0.05,6080.00,4200.00,1880.00
+ORD0225,3/22/2026,Free State,Megan,Office Desk,Furniture,5,3200,0.05,15200.00,10500.00,4700.00
+ORD0227,2/11/2026,Eastern Cape,Megan,Desk Chair,Furniture,8,1800,0.1,12960.00,8400.00,4560.00
+ORD0234,4/28/2026,Gauteng,Sipho,Office Desk,Furniture,2,3200,0.1,5760.00,4200.00,1560.00
+ORD0237,1/11/2026,Eastern Cape,Daniel,Office Desk,Furniture,3,3200,0.15,8160.00,6300.00,1860.00
+ORD0245,11/18/2026,Gauteng,Sipho,Office Desk,Furniture,3,3200,0.1,8640.00,6300.00,2340.00
+ORD0246,8/15/2026,Gauteng,Ayesha,Desk Chair,Furniture,5,1800,0.15,7650.00,5250.00,2400.00
+ORD0254,7/29/2026,Gauteng,Ayesha,Office Desk,Furniture,1,3200,0.05,3040.00,2100.00,940.00
+ORD0258,11/26/2026,Gauteng,Daniel,Office Desk,Furniture,3,3200,0.15,8160.00,6300.00,1860.00
+ORD0259,8/5/2026,KwaZulu-Natal,Lerato,Office Desk,Furniture,1,3200,0.05,3040.00,2100.00,940.00
+ORD0267,8/25/2026,Free State,Sipho,Desk Chair,Furniture,7,1800,0.15,10710.00,7350.00,3360.00
+ORD0269,9/4/2026,Gauteng,Ayesha,Office Desk,Furniture,2,3200,0.15,5440.00,4200.00,1240.00
+ORD0281,11/11/2026,Eastern Cape,Lerato,Office Desk,Furniture,4,3200,0.15,10880.00,8400.00,2480.00
+ORD0282,2/13/2026,Free State,Megan,Office Desk,Furniture,2,3200,0.15,5440.00,4200.00,1240.00
+ORD0291,3/5/2026,Eastern Cape,Sipho,Office Desk,Furniture,7,3200,0.1,20160.00,14700.00,5460.00
+ORD0295,6/1/2026,Eastern Cape,Lerato,Desk Chair,Furniture,8,1800,0.15,12240.00,8400.00,3840.00
+ORD0300,7/7/2026,Gauteng,Megan,Office Desk,Furniture,7,3200,0.15,19040.00,14700.00,4340.00
+ORD0307,6/13/2026,Free State,Ayesha,Office Desk,Furniture,2,3200,0.15,5440.00,4200.00,1240.00
+ORD0310,7/4/2026,Western Cape,Megan,Office Desk,Furniture,8,3200,0.15,21760.00,16800.00,4960.00
+ORD0317,11/22/2026,Free State,Megan,Desk Chair,Furniture,3,1800,0.05,5130.00,3150.00,1980.00
+ORD0320,11/25/2026,Eastern Cape,Megan,Desk Chair,Furniture,4,1800,0.15,6120.00,4200.00,1920.00
+ORD0334,5/16/2026,Gauteng,Sipho,Office Desk,Furniture,7,3200,0.05,21280.00,14700.00,6580.00
+ORD0342,6/3/2026,KwaZulu-Natal,Sipho,Office Desk,Furniture,8,3200,0.15,21760.00,16800.00,4960.00
+ORD0351,9/30/2026,Free State,Sipho,Office Desk,Furniture,6,3200,0.05,18240.00,12600.00,5640.00
+ORD0353,6/2/2026,KwaZulu-Natal,Sipho,Desk Chair,Furniture,4,1800,0.1,6480.00,4200.00,2280.00
+ORD0356,1/22/2026,Eastern Cape,Daniel,Desk Chair,Furniture,2,1800,0.05,3420.00,2100.00,1320.00
+ORD0373,8/17/2026,Free State,Daniel,Desk Chair,Furniture,6,1800,0.05,10260.00,6300.00,3960.00
+ORD0376,9/15/2026,KwaZulu-Natal,Megan,Desk Chair,Furniture,2,1800,0.05,3420.00,2100.00,1320.00
+ORD0378,11/7/2026,Eastern Cape,Megan,Office Desk,Furniture,7,3200,0.15,19040.00,14700.00,4340.00
+ORD0386,8/5/2026,Gauteng,Thabo,Office Desk,Furniture,2,3200,0.15,5440.00,4200.00,1240.00
+ORD0402,4/26/2026,Gauteng,Megan,Desk Chair,Furniture,3,1800,0.1,4860.00,3150.00,1710.00
+ORD0404,4/15/2026,KwaZulu-Natal,Thabo,Office Desk,Furniture,2,3200,0.1,5760.00,4200.00,1560.00
+ORD0411,5/14/2026,Gauteng,Daniel,Office Desk,Furniture,8,3200,0.1,23040.00,16800.00,6240.00
+ORD0412,8/29/2026,KwaZulu-Natal,Sipho,Office Desk,Furniture,4,3200,0.05,12160.00,8400.00,3760.00
+ORD0416,6/22/2026,Eastern Cape,Lerato,Desk Chair,Furniture,8,1800,0.1,12960.00,8400.00,4560.00
+ORD0423,5/21/2026,Eastern Cape,Lerato,Desk Chair,Furniture,1,1800,0.15,1530.00,1050.00,480.00
+ORD0425,9/27/2026,Eastern Cape,Thabo,Desk Chair,Furniture,6,1800,0.05,10260.00,6300.00,3960.00
+ORD0436,2/8/2026,Gauteng,Daniel,Office Desk,Furniture,7,3200,0.05,21280.00,14700.00,6580.00
+ORD0448,8/11/2026,Eastern Cape,Thabo,Desk Chair,Furniture,7,1800,0.05,11970.00,7350.00,4620.00
+ORD0449,7/4/2026,Free State,Megan,Desk Chair,Furniture,4,1800,0.1,6480.00,4200.00,2280.00
+ORD0451,7/22/2026,Eastern Cape,Ayesha,Office Desk,Furniture,7,3200,0.05,21280.00,14700.00,6580.00
+ORD0455,7/21/2026,Western Cape,Megan,Office Desk,Furniture,2,3200,0.15,5440.00,4200.00,1240.00
+ORD0471,3/23/2026,Western Cape,Sipho,Office Desk,Furniture,7,3200,0.1,20160.00,14700.00,5460.00
+ORD0476,2/28/2026,KwaZulu-Natal,Megan,Desk Chair,Furniture,8,1800,0.15,12240.00,8400.00,3840.00
+ORD0480,4/4/2026,Eastern Cape,Sipho,Office Desk,Furniture,3,3200,0.15,8160.00,6300.00,1860.00
+ORD0483,4/6/2026,Gauteng,Ayesha,Office Desk,Furniture,8,3200,0.15,21760.00,16800.00,4960.00
+ORD0487,4/23/2026,Western Cape,Megan,Desk Chair,Furniture,1,1800,0.05,1710.00,1050.00,660.00
+ORD0500,9/21/2026,Eastern Cape,Ayesha,Desk Chair,Furniture,6,1800,0.1,9720.00,6300.00,3420.00
+ORD0001,11/24/2026,Western Cape,Lerato,Monitor,Electronics,1,2200,0.05,2090.00,1450.00,640.00
+ORD0002,3/13/2026,Eastern Cape,Thabo,Monitor,Electronics,2,2200,0.15,3740.00,2900.00,840.00
+ORD0005,5/23/2026,KwaZulu-Natal,Ayesha,Laptop,Electronics,3,8500,0.1,22950.00,18300.00,4650.00
+ORD0021,7/15/2026,Gauteng,Daniel,Printer,Electronics,5,2600,0.15,11050.00,9250.00,1800.00
+ORD0023,3/22/2026,Free State,Lerato,Printer,Electronics,1,2600,0.05,2470.00,1850.00,620.00
+ORD0024,9/17/2026,Free State,Lerato,Monitor,Electronics,5,2200,0.15,9350.00,7250.00,2100.00
+ORD0028,2/13/2026,Western Cape,Lerato,Printer,Electronics,2,2600,0.15,4420.00,3700.00,720.00
+ORD0032,6/23/2026,Western Cape,Thabo,Laptop,Electronics,4,8500,0.15,28900.00,24400.00,4500.00
+ORD0035,3/9/2026,Eastern Cape,Lerato,Printer,Electronics,4,2600,0.1,9360.00,7400.00,1960.00
+ORD0036,2/18/2026,Eastern Cape,Sipho,Monitor,Electronics,7,2200,0.05,14630.00,10150.00,4480.00
+ORD0040,5/8/2026,Gauteng,Thabo,Monitor,Electronics,8,2200,0.15,14960.00,11600.00,3360.00
+ORD0042,9/6/2026,Gauteng,Lerato,Printer,Electronics,4,2600,0.1,9360.00,7400.00,1960.00
+ORD0043,7/14/2026,Eastern Cape,Ayesha,Laptop,Electronics,7,8500,0.05,56525.00,42700.00,13825.00
+ORD0047,2/5/2026,Gauteng,Megan,Monitor,Electronics,4,2200,0.1,7920.00,5800.00,2120.00
+ORD0048,5/7/2026,Free State,Megan,Laptop,Electronics,2,8500,0.1,15300.00,12200.00,3100.00
+ORD0051,2/7/2026,Free State,Thabo,Laptop,Electronics,8,8500,0.15,57800.00,48800.00,9000.00
+ORD0055,3/1/2026,KwaZulu-Natal,Megan,Monitor,Electronics,3,2200,0.05,6270.00,4350.00,1920.00
+ORD0057,5/9/2026,KwaZulu-Natal,Thabo,Laptop,Electronics,2,8500,0.1,15300.00,12200.00,3100.00
+ORD0060,3/18/2026,Free State,Lerato,Laptop,Electronics,6,8500,0.15,43350.00,36600.00,6750.00
+ORD0066,4/13/2026,Western Cape,Lerato,Printer,Electronics,6,2600,0.05,14820.00,11100.00,3720.00
+ORD0071,9/19/2026,Western Cape,Ayesha,Monitor,Electronics,7,2200,0.15,13090.00,10150.00,2940.00
+ORD0074,6/10/2026,KwaZulu-Natal,Daniel,Monitor,Electronics,5,2200,0.15,9350.00,7250.00,2100.00
+ORD0082,11/9/2026,Free State,Lerato,Monitor,Electronics,8,2200,0.1,15840.00,11600.00,4240.00
+ORD0085,9/23/2026,Western Cape,Thabo,Printer,Electronics,1,2600,0.15,2210.00,1850.00,360.00
+ORD0087,6/12/2026,Eastern Cape,Lerato,Printer,Electronics,7,2600,0.15,15470.00,12950.00,2520.00
+ORD0094,7/19/2026,Gauteng,Ayesha,Laptop,Electronics,7,8500,0.1,53550.00,42700.00,10850.00
+ORD0096,4/23/2026,Eastern Cape,Sipho,Printer,Electronics,4,2600,0.05,9880.00,7400.00,2480.00
+ORD0098,3/7/2026,Free State,Daniel,Laptop,Electronics,7,8500,0.15,50575.00,42700.00,7875.00
+ORD0102,2/11/2026,Gauteng,Ayesha,Printer,Electronics,1,2600,0.15,2210.00,1850.00,360.00
+ORD0106,11/7/2026,Gauteng,Megan,Monitor,Electronics,3,2200,0.05,6270.00,4350.00,1920.00
+ORD0109,10/17/2026,Eastern Cape,Daniel,Laptop,Electronics,6,8500,0.15,43350.00,36600.00,6750.00
+ORD0124,4/21/2026,Free State,Megan,Printer,Electronics,5,2600,0.15,11050.00,9250.00,1800.00
+ORD0125,5/25/2026,Western Cape,Ayesha,Monitor,Electronics,4,2200,0.05,8360.00,5800.00,2560.00
+ORD0129,4/5/2026,Gauteng,Thabo,Laptop,Electronics,5,8500,0.1,38250.00,30500.00,7750.00
+ORD0130,7/25/2026,Gauteng,Lerato,Printer,Electronics,2,2600,0.15,4420.00,3700.00,720.00
+ORD0136,3/22/2026,Free State,Sipho,Laptop,Electronics,7,8500,0.1,53550.00,42700.00,10850.00
+ORD0137,5/30/2026,KwaZulu-Natal,Daniel,Laptop,Electronics,4,8500,0.05,32300.00,24400.00,7900.00
+ORD0138,8/21/2026,Free State,Daniel,Monitor,Electronics,4,2200,0.05,8360.00,5800.00,2560.00
+ORD0143,8/13/2026,Unknown,Megan,Monitor,Electronics,1,2200,0.1,1980.00,1450.00,530.00
+ORD0147,9/9/2026,Eastern Cape,Ayesha,Monitor,Electronics,8,2200,0.05,16720.00,11600.00,5120.00
+ORD0148,6/14/2026,Eastern Cape,Daniel,Monitor,Electronics,3,2200,0.05,6270.00,4350.00,1920.00
+ORD0151,9/21/2026,Gauteng,Lerato,Laptop,Electronics,8,8500,0.1,61200.00,48800.00,12400.00
+ORD0159,3/11/2026,KwaZulu-Natal,Megan,Monitor,Electronics,5,2200,0.1,9900.00,7250.00,2650.00
+ORD0160,5/17/2026,Free State,Megan,Laptop,Electronics,5,8500,0.05,40375.00,30500.00,9875.00
+ORD0166,8/22/2026,Western Cape,Thabo,Laptop,Electronics,3,8500,0.1,22950.00,18300.00,4650.00
+ORD0169,1/19/2026,Western Cape,Daniel,Monitor,Electronics,4,2200,0.05,8360.00,5800.00,2560.00
+ORD0171,6/3/2026,Gauteng,Ayesha,Laptop,Electronics,1,8500,0.05,8075.00,6100.00,1975.00
+ORD0180,1/5/2026,Western Cape,Megan,Laptop,Electronics,8,8500,0.05,64600.00,48800.00,15800.00
+ORD0182,3/12/2026,Eastern Cape,Thabo,Monitor,Electronics,1,2200,0.05,2090.00,1450.00,640.00
+ORD0188,10/2/2026,KwaZulu-Natal,Megan,Monitor,Electronics,8,2200,0.05,16720.00,11600.00,5120.00
+ORD0205,2/2/2026,Free State,Megan,Printer,Electronics,8,2600,0.05,19760.00,14800.00,4960.00
+ORD0206,2/25/2026,Gauteng,Daniel,Printer,Electronics,4,2600,0.15,8840.00,7400.00,1440.00
+ORD0215,2/16/2026,Gauteng,Daniel,Monitor,Electronics,2,2200,0.1,3960.00,2900.00,1060.00
+ORD0217,6/18/2026,Eastern Cape,Daniel,Monitor,Electronics,7,2200,0.05,14630.00,10150.00,4480.00
+ORD0231,1/29/2026,Western Cape,Lerato,Laptop,Electronics,4,8500,0.05,32300.00,24400.00,7900.00
+ORD0235,1/10/2026,Free State,Sipho,Printer,Electronics,2,2600,0.05,4940.00,3700.00,1240.00
+ORD0241,11/21/2026,KwaZulu-Natal,Daniel,Monitor,Electronics,4,2200,0.05,8360.00,5800.00,2560.00
+ORD0244,9/10/2026,Free State,Ayesha,Printer,Electronics,8,2600,0.15,17680.00,14800.00,2880.00
+ORD0247,9/17/2026,Eastern Cape,Thabo,Monitor,Electronics,5,2200,0.1,9900.00,7250.00,2650.00
+ORD0250,1/22/2026,Free State,Sipho,Printer,Electronics,4,2600,0.05,9880.00,7400.00,2480.00
+ORD0256,6/20/2026,KwaZulu-Natal,Daniel,Monitor,Electronics,3,2200,0.05,6270.00,4350.00,1920.00
+ORD0262,9/27/2026,Western Cape,Megan,Laptop,Electronics,6,8500,0.15,43350.00,36600.00,6750.00
+ORD0264,8/13/2026,Western Cape,Sipho,Laptop,Electronics,7,8500,0.05,56525.00,42700.00,13825.00
+ORD0266,6/8/2026,Free State,Sipho,Printer,Electronics,4,2600,0.05,9880.00,7400.00,2480.00
+ORD0271,8/12/2026,KwaZulu-Natal,Thabo,Monitor,Electronics,4,2200,0.1,7920.00,5800.00,2120.00
+ORD0272,8/1/2026,KwaZulu-Natal,Lerato,Laptop,Electronics,7,8500,0.15,50575.00,42700.00,7875.00
+ORD0278,3/4/2026,Free State,Sipho,Laptop,Electronics,4,8500,0.1,30600.00,24400.00,6200.00
+ORD0279,2/2/2026,Free State,Thabo,Monitor,Electronics,8,2200,0.15,14960.00,11600.00,3360.00
+ORD0283,9/17/2026,Gauteng,Daniel,Laptop,Electronics,7,8500,0.1,53550.00,42700.00,10850.00
+ORD0301,3/20/2026,Eastern Cape,Thabo,Printer,Electronics,6,2600,0.05,14820.00,11100.00,3720.00
+ORD0311,2/14/2026,Eastern Cape,Megan,Monitor,Electronics,5,2200,0.1,9900.00,7250.00,2650.00
+ORD0313,2/7/2026,KwaZulu-Natal,Lerato,Printer,Electronics,8,2600,0.15,17680.00,14800.00,2880.00
+ORD0321,11/24/2026,KwaZulu-Natal,Daniel,Laptop,Electronics,8,8500,0.15,57800.00,48800.00,9000.00
+ORD0322,6/4/2026,KwaZulu-Natal,Sipho,Printer,Electronics,4,2600,0.1,9360.00,7400.00,1960.00
+ORD0323,2/7/2026,Eastern Cape,Sipho,Laptop,Electronics,3,8500,0.1,22950.00,18300.00,4650.00
+ORD0330,8/28/2026,Gauteng,Thabo,Printer,Electronics,5,2600,0.1,11700.00,9250.00,2450.00
+ORD0332,1/25/2026,Free State,Daniel,Laptop,Electronics,5,8500,0.1,38250.00,30500.00,7750.00
+ORD0336,7/17/2026,Free State,Thabo,Printer,Electronics,5,2600,0.15,11050.00,9250.00,1800.00
+ORD0337,3/7/2026,KwaZulu-Natal,Megan,Monitor,Electronics,7,2200,0.05,14630.00,10150.00,4480.00
+ORD0344,6/7/2026,Free State,Megan,Laptop,Electronics,8,8500,0.05,64600.00,48800.00,15800.00
+ORD0349,8/30/2026,Western Cape,Megan,Laptop,Electronics,3,8500,0.15,21675.00,18300.00,3375.00
+ORD0350,6/16/2026,Western Cape,Sipho,Printer,Electronics,7,2600,0.05,17290.00,12950.00,4340.00
+ORD0363,5/27/2026,Western Cape,Megan,Laptop,Electronics,2,8500,0.15,14450.00,12200.00,2250.00
+ORD0366,10/18/2026,Eastern Cape,Daniel,Monitor,Electronics,6,2200,0.05,12540.00,8700.00,3840.00
+ORD0367,10/6/2026,Eastern Cape,Ayesha,Printer,Electronics,3,2600,0.15,6630.00,5550.00,1080.00
+ORD0374,10/21/2026,Western Cape,Thabo,Laptop,Electronics,5,8500,0.05,40375.00,30500.00,9875.00
+ORD0383,1/29/2026,Eastern Cape,Sipho,Printer,Electronics,3,2600,0.15,6630.00,5550.00,1080.00
+ORD0384,10/16/2026,Gauteng,Sipho,Laptop,Electronics,8,8500,0.05,64600.00,48800.00,15800.00
+ORD0385,5/11/2026,Gauteng,Thabo,Laptop,Electronics,4,8500,0.15,28900.00,24400.00,4500.00
+ORD0387,8/30/2026,Western Cape,Lerato,Laptop,Electronics,5,8500,0.1,38250.00,30500.00,7750.00
+ORD0389,7/12/2026,Gauteng,Lerato,Monitor,Electronics,3,2200,0.05,6270.00,4350.00,1920.00
+ORD0391,6/2/2026,Eastern Cape,Lerato,Printer,Electronics,7,2600,0.15,15470.00,12950.00,2520.00
+ORD0393,2/27/2026,Gauteng,Lerato,Laptop,Electronics,7,8500,0.15,50575.00,42700.00,7875.00
+ORD0394,4/16/2026,Gauteng,Sipho,Monitor,Electronics,2,2200,0.15,3740.00,2900.00,840.00
+ORD0429,3/29/2026,KwaZulu-Natal,Megan,Monitor,Electronics,8,2200,0.1,15840.00,11600.00,4240.00
+ORD0431,5/19/2026,Free State,Megan,Laptop,Electronics,2,8500,0.05,16150.00,12200.00,3950.00
+ORD0441,2/24/2026,Eastern Cape,Ayesha,Monitor,Electronics,1,2200,0.05,2090.00,1450.00,640.00
+ORD0444,10/11/2026,Gauteng,Ayesha,Monitor,Electronics,6,2200,0.1,11880.00,8700.00,3180.00
+ORD0454,5/30/2026,Eastern Cape,Ayesha,Printer,Electronics,4,2600,0.05,9880.00,7400.00,2480.00
+ORD0457,5/30/2026,Western Cape,Daniel,Monitor,Electronics,7,2200,0.1,13860.00,10150.00,3710.00
+ORD0459,2/7/2026,Eastern Cape,Megan,Printer,Electronics,8,2600,0.15,17680.00,14800.00,2880.00
+ORD0462,11/10/2026,Eastern Cape,Thabo,Laptop,Electronics,7,8500,0.05,56525.00,42700.00,13825.00
+ORD0468,6/28/2026,Eastern Cape,Ayesha,Printer,Electronics,2,2600,0.1,4680.00,3700.00,980.00
+ORD0485,9/16/2026,Eastern Cape,Daniel,Printer,Electronics,7,2600,0.1,16380.00,12950.00,3430.00
+ORD0489,9/19/2026,Free State,Ayesha,Monitor,Electronics,2,2200,0.05,4180.00,2900.00,1280.00
+ORD0490,10/5/2026,Western Cape,Sipho,Laptop,Electronics,8,8500,0.15,57800.00,48800.00,9000.00
+ORD0496,5/17/2026,Gauteng,Ayesha,Monitor,Electronics,3,2200,0.1,5940.00,4350.00,1590.00
+ORD0498,7/21/2026,KwaZulu-Natal,Daniel,Printer,Electronics,3,2600,0.15,6630.00,5550.00,1080.00
+ORD0013,5/6/2026,KwaZulu-Natal,Daniel,Keyboard,Accessories,8,450,0.1,3240.00,1760.00,1480.00
+ORD0016,6/11/2026,Eastern Cape,Lerato,Mouse,Accessories,8,250,0.1,1800.00,880.00,920.00
+ORD0017,5/16/2026,Unknown,Ayesha,Keyboard,Accessories,4,450,0.15,1530.00,880.00,650.00
+ORD0018,10/27/2026,Western Cape,Lerato,Headset,Accessories,7,700,0.05,4655.00,2520.00,2135.00
+ORD0020,11/18/2026,Gauteng,Sipho,Keyboard,Accessories,7,450,0.15,2677.50,1540.00,1137.50
+ORD0029,9/1/2026,Free State,Sipho,Keyboard,Accessories,5,450,0.15,1912.50,1100.00,812.50
+ORD0030,4/19/2026,KwaZulu-Natal,Sipho,Mouse,Accessories,5,250,0.1,1125.00,550.00,575.00
+ORD0034,2/6/2026,Western Cape,Megan,Mouse,Accessories,5,250,0.1,1125.00,550.00,575.00
+ORD0046,9/2/2026,Gauteng,Lerato,Keyboard,Accessories,1,450,0.15,382.50,220.00,162.50
+ORD0050,5/16/2026,Eastern Cape,Ayesha,Headset,Accessories,3,700,0.05,1995.00,1080.00,915.00
+ORD0061,8/9/2026,KwaZulu-Natal,Thabo,keyboard,Accessories,1,450,0.05,427.50,220.00,207.50
+ORD0064,1/13/2026,Western Cape,Ayesha,Keyboard,Accessories,6,450,0.1,2430.00,1320.00,1110.00
+ORD0067,1/13/2026,KwaZulu-Natal,Thabo,Mouse,Accessories,7,250,0.05,1662.50,770.00,892.50
+ORD0070,2/25/2026,Eastern Cape,Megan,Headset,Accessories,6,700,0.05,3990.00,2160.00,1830.00
+ORD0072,1/23/2026,Free State,Daniel,Headset,Accessories,1,700,0.15,595.00,360.00,235.00
+ORD0077,6/4/2026,KwaZulu-Natal,Lerato,Headset,Accessories,1,700,0.05,665.00,360.00,305.00
+ORD0086,8/22/2026,Free State,Megan,Keyboard,Accessories,8,450,0.15,3060.00,1760.00,1300.00
+ORD0089,9/6/2026,Gauteng,Daniel,Mouse,Accessories,5,250,0.1,1125.00,550.00,575.00
+ORD0090,5/27/2026,KwaZulu-Natal,Megan,Mouse,Accessories,5,250,0.05,1187.50,550.00,637.50
+ORD0092,3/20/2026,Eastern Cape,Ayesha,Mouse,Accessories,2,250,0.1,450.00,220.00,230.00
+ORD0095,6/2/2026,Free State,Megan,Headset,Accessories,7,700,0.15,4165.00,2520.00,1645.00
+ORD0097,1/15/2026,Western Cape,Sipho,Headset,Accessories,6,700,0.1,3780.00,2160.00,1620.00
+ORD0105,2/28/2026,KwaZulu-Natal,Lerato,Mouse,Accessories,8,250,0.05,1900.00,880.00,1020.00
+ORD0108,10/31/2026,Free State,Thabo,Mouse,Accessories,2,250,0.05,475.00,220.00,255.00
+ORD0111,2/24/2026,Western Cape,Sipho,Headset,Accessories,6,700,0.1,3780.00,2160.00,1620.00
+ORD0114,8/19/2026,Free State,Daniel,Mouse,Accessories,8,250,0.15,1700.00,880.00,820.00
+ORD0116,9/7/2026,KwaZulu-Natal,Ayesha,Mouse,Accessories,6,250,0.05,1425.00,660.00,765.00
+ORD0118,5/4/2026,Western Cape,Daniel,Headset,Accessories,8,700,0.15,4760.00,2880.00,1880.00
+ORD0120,4/24/2026,Free State,Ayesha,Headset,Accessories,4,700,0.05,2660.00,1440.00,1220.00
+ORD0132,8/2/2026,Eastern Cape,Ayesha,Mouse,Accessories,7,250,0.1,1575.00,770.00,805.00
+ORD0133,10/29/2026,Free State,Thabo,Headset,Accessories,5,700,0.15,2975.00,1800.00,1175.00
+ORD0139,4/12/2026,Western Cape,Daniel,Headset,Accessories,2,700,0.15,1190.00,720.00,470.00
+ORD0142,6/5/2026,Free State,Sipho,Headset,Accessories,5,700,0.15,2975.00,1800.00,1175.00
+ORD0153,5/17/2026,Eastern Cape,Thabo,Keyboard,Accessories,5,450,0.1,2025.00,1100.00,925.00
+ORD0154,1/15/2026,Free State,Thabo,Mouse,Accessories,3,250,0.05,712.50,330.00,382.50
+ORD0156,3/2/2026,Free State,Daniel,Keyboard,Accessories,8,450,0.05,3420.00,1760.00,1660.00
+ORD0157,5/20/2026,Western Cape,Sipho,Headset,Accessories,8,700,0.1,5040.00,2880.00,2160.00
+ORD0161,9/8/2026,Eastern Cape,Ayesha,Keyboard,Accessories,8,450,0.15,3060.00,1760.00,1300.00
+ORD0162,6/20/2026,Western Cape,Daniel,Headset,Accessories,8,700,0.05,5320.00,2880.00,2440.00
+ORD0163,5/3/2026,Gauteng,Ayesha,Headset,Accessories,4,700,0.1,2520.00,1440.00,1080.00
+ORD0174,7/15/2026,Western Cape,Lerato,Mouse,Accessories,8,250,0.15,1700.00,880.00,820.00
+ORD0176,5/28/2026,KwaZulu-Natal,Megan,Keyboard,Accessories,2,450,0.1,810.00,440.00,370.00
+ORD0177,6/3/2026,KwaZulu-Natal,Lerato,Headset,Accessories,5,700,0.1,3150.00,1800.00,1350.00
+ORD0181,6/30/2026,KwaZulu-Natal,Daniel,Mouse,Accessories,4,250,0.15,850.00,440.00,410.00
+ORD0193,3/11/2026,Free State,Sipho,Headset,Accessories,8,700,0.05,5320.00,2880.00,2440.00
+ORD0204,1/27/2026,Gauteng,Daniel,Keyboard,Accessories,7,450,0.15,2677.50,1540.00,1137.50
+ORD0208,7/25/2026,Eastern Cape,Thabo,Headset,Accessories,2,700,0.1,1260.00,720.00,540.00
+ORD0216,7/10/2026,Free State,Megan,Keyboard,Accessories,1,450,0.15,382.50,220.00,162.50
+ORD0219,9/17/2026,Western Cape,Thabo,Mouse,Accessories,3,250,0.1,675.00,330.00,345.00
+ORD0224,9/29/2026,Eastern Cape,Ayesha,Mouse,Accessories,7,250,0.1,1575.00,770.00,805.00
+ORD0229,6/26/2026,Free State,Sipho,Headset,Accessories,2,700,0.05,1330.00,720.00,610.00
+ORD0233,8/9/2026,Free State,Daniel,Keyboard,Accessories,3,450,0.1,1215.00,660.00,555.00
+ORD0236,10/21/2026,Gauteng,Sipho,Headset,Accessories,7,700,0.05,4655.00,2520.00,2135.00
+ORD0239,10/29/2026,KwaZulu-Natal,Daniel,Headset,Accessories,2,700,0.1,1260.00,720.00,540.00
+ORD0249,11/1/2026,Free State,Daniel,Headset,Accessories,8,700,0.15,4760.00,2880.00,1880.00
+ORD0251,9/14/2026,Gauteng,Ayesha,Keyboard,Accessories,1,450,0.1,405.00,220.00,185.00
+ORD0253,9/26/2026,KwaZulu-Natal,Sipho,Keyboard,Accessories,6,450,0.05,2565.00,1320.00,1245.00
+ORD0255,2/18/2026,Free State,Lerato,Headset,Accessories,5,700,0.05,3325.00,1800.00,1525.00
+ORD0257,7/20/2026,Free State,Sipho,Keyboard,Accessories,2,450,0.05,855.00,440.00,415.00
+ORD0268,3/24/2026,Gauteng,Daniel,Mouse,Accessories,3,250,0.05,712.50,330.00,382.50
+ORD0270,2/12/2026,Free State,Lerato,Keyboard,Accessories,5,450,0.1,2025.00,1100.00,925.00
+ORD0275,8/30/2026,Free State,Thabo,Keyboard,Accessories,8,450,0.1,3240.00,1760.00,1480.00
+ORD0277,11/8/2026,Western Cape,Ayesha,Headset,Accessories,2,700,0.05,1330.00,720.00,610.00
+ORD0280,11/20/2026,Eastern Cape,Thabo,Mouse,Accessories,3,250,0.05,712.50,330.00,382.50
+ORD0285,6/26/2026,KwaZulu-Natal,Lerato,Mouse,Accessories,2,250,0.15,425.00,220.00,205.00
+ORD0289,6/8/2026,Gauteng,Daniel,Headset,Accessories,8,700,0.05,5320.00,2880.00,2440.00
+ORD0292,6/23/2026,KwaZulu-Natal,Megan,Keyboard,Accessories,8,450,0.1,3240.00,1760.00,1480.00
+ORD0302,10/21/2026,KwaZulu-Natal,Daniel,Keyboard,Accessories,6,450,0.1,2430.00,1320.00,1110.00
+ORD0304,9/23/2026,KwaZulu-Natal,Daniel,Headset,Accessories,2,700,0.05,1330.00,720.00,610.00
+ORD0305,8/17/2026,Western Cape,Thabo,Mouse,Accessories,5,250,0.1,1125.00,550.00,575.00
+ORD0308,6/3/2026,Free State,Lerato,Keyboard,Accessories,3,450,0.05,1282.50,660.00,622.50
+ORD0314,10/10/2026,Free State,Thabo,Keyboard,Accessories,3,450,0.1,1215.00,660.00,555.00
+ORD0324,8/26/2026,Western Cape,Ayesha,Mouse,Accessories,6,250,0.15,1275.00,660.00,615.00
+ORD0335,1/27/2026,KwaZulu-Natal,Thabo,Mouse,Accessories,6,250,0.15,1275.00,660.00,615.00
+ORD0338,7/7/2026,Free State,Sipho,Keyboard,Accessories,4,450,0.15,1530.00,880.00,650.00
+ORD0347,2/26/2026,KwaZulu-Natal,Sipho,Mouse,Accessories,1,250,0.1,225.00,110.00,115.00
+ORD0348,3/19/2026,Free State,Megan,Headset,Accessories,4,700,0.1,2520.00,1440.00,1080.00
+ORD0352,4/9/2026,KwaZulu-Natal,Lerato,Mouse,Accessories,5,250,0.15,1062.50,550.00,512.50
+ORD0355,10/6/2026,Western Cape,Ayesha,Headset,Accessories,7,700,0.05,4655.00,2520.00,2135.00
+ORD0369,5/12/2026,KwaZulu-Natal,Megan,Keyboard,Accessories,1,450,0.05,427.50,220.00,207.50
+ORD0370,4/9/2026,Free State,Ayesha,Keyboard,Accessories,7,450,0.1,2835.00,1540.00,1295.00
+ORD0372,6/15/2026,Eastern Cape,Lerato,Mouse,Accessories,1,250,0.05,237.50,110.00,127.50
+ORD0377,4/24/2026,Western Cape,Sipho,Mouse,Accessories,3,250,0.1,675.00,330.00,345.00
+ORD0379,4/22/2026,Eastern Cape,Megan,Mouse,Accessories,2,250,0.15,425.00,220.00,205.00
+ORD0381,4/14/2026,Free State,Sipho,Keyboard,Accessories,3,450,0.05,1282.50,660.00,622.50
+ORD0388,11/25/2026,Unknown,Sipho,Headset,Accessories,6,700,0.1,3780.00,2160.00,1620.00
+ORD0398,9/24/2026,KwaZulu-Natal,Thabo,Mouse,Accessories,7,250,0.05,1662.50,770.00,892.50
+ORD0399,10/13/2026,Eastern Cape,Thabo,Keyboard,Accessories,7,450,0.15,2677.50,1540.00,1137.50
+ORD0400,6/26/2026,Eastern Cape,Lerato,Headset,Accessories,6,700,0.1,3780.00,2160.00,1620.00
+ORD0401,6/3/2026,Eastern Cape,Lerato,Headset,Accessories,3,700,0.15,1785.00,1080.00,705.00
+ORD0403,7/31/2026,Western Cape,Ayesha,Headset,Accessories,3,700,0.1,1890.00,1080.00,810.00
+ORD0405,10/2/2026,Eastern Cape,Daniel,Mouse,Accessories,1,250,0.05,237.50,110.00,127.50
+ORD0410,5/25/2026,KwaZulu-Natal,Ayesha,Headset,Accessories,8,700,0.15,4760.00,2880.00,1880.00
+ORD0415,4/28/2026,Free State,Daniel,Headset,Accessories,4,700,0.1,2520.00,1440.00,1080.00
+ORD0417,6/30/2026,Eastern Cape,Lerato,Keyboard,Accessories,3,450,0.15,1147.50,660.00,487.50
+ORD0426,7/11/2026,Western Cape,Daniel,Headset,Accessories,8,700,0.15,4760.00,2880.00,1880.00
+ORD0433,3/15/2026,Western Cape,Megan,Headset,Accessories,2,700,0.05,1330.00,720.00,610.00
+ORD0434,5/4/2026,Western Cape,Daniel,Headset,Accessories,6,700,0.1,3780.00,2160.00,1620.00
+ORD0438,7/12/2026,Eastern Cape,Thabo,Headset,Accessories,3,700,0.15,1785.00,1080.00,705.00
+ORD0440,3/20/2026,KwaZulu-Natal,Ayesha,Headset,Accessories,3,700,0.1,1890.00,1080.00,810.00
+ORD0445,7/31/2026,Western Cape,Megan,Headset,Accessories,2,700,0.15,1190.00,720.00,470.00
+ORD0452,8/9/2026,Free State,Daniel,Keyboard,Accessories,5,450,0.05,2137.50,1100.00,1037.50
+ORD0456,10/7/2026,Western Cape,Sipho,Keyboard,Accessories,1,450,0.1,405.00,220.00,185.00
+ORD0460,9/17/2026,Free State,Megan,Headset,Accessories,1,700,0.05,665.00,360.00,305.00
+ORD0464,9/23/2026,Eastern Cape,Sipho,Mouse,Accessories,8,250,0.05,1900.00,880.00,1020.00
+ORD0470,2/25/2026,Western Cape,Megan,Keyboard,Accessories,4,450,0.15,1530.00,880.00,650.00
+ORD0472,11/19/2026,Eastern Cape,Thabo,Keyboard,Accessories,3,450,0.1,1215.00,660.00,555.00
+ORD0473,11/11/2026,Eastern Cape,Sipho,Mouse,Accessories,8,250,0.15,1700.00,880.00,820.00
+ORD0474,1/3/2026,Gauteng,Megan,Mouse,Accessories,4,250,0.05,950.00,440.00,510.00
+ORD0475,2/22/2026,Western Cape,Sipho,Keyboard,Accessories,6,450,0.05,2565.00,1320.00,1245.00
+ORD0477,7/18/2026,KwaZulu-Natal,Sipho,Headset,Accessories,2,700,0.05,1330.00,720.00,610.00
+ORD0478,11/13/2026,Free State,Thabo,Keyboard,Accessories,5,450,0.15,1912.50,1100.00,812.50
+ORD0481,11/2/2026,Western Cape,Sipho,Keyboard,Accessories,7,450,0.1,2835.00,1540.00,1295.00
+ORD0482,11/22/2026,KwaZulu-Natal,Lerato,Keyboard,Accessories,3,450,0.1,1215.00,660.00,555.00
+ORD0488,5/28/2026,Eastern Cape,Megan,Keyboard,Accessories,8,450,0.15,3060.00,1760.00,1300.00
+ORD0494,4/16/2026,KwaZulu-Natal,Megan,Mouse,Accessories,1,250,0.15,212.50,110.00,102.50
+ORD0495,5/24/2026,KwaZulu-Natal,Megan,Keyboard,Accessories,6,450,0.05,2565.00,1320.00,1245.00
+,,,,,,,,,,,
+,,0,0,0,0,,,,,,
